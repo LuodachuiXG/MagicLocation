@@ -10,3 +10,4 @@
 .cxx
 app/build/
 app/release/
+/key.jks
